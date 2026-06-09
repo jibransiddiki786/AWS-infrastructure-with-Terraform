@@ -1,0 +1,17 @@
+# Terraform files — ye GitHub pe mat jaane dena
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+tfplan
+
+# Actual values wali file — secrets hain
+terraform.tfvars
+
+# AWS credentials kabhi bhi commit mat karo
+.aws/
+credentials
+
+# OS files
+.DS_Store

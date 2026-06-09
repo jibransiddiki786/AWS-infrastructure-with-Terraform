@@ -1,0 +1,10 @@
+# Isko copy karo: cp terraform.tfvars.example terraform.tfvars
+# Phir apni values fill karo
+
+aws_region   = "ap-south-1"
+project_name = "devops-portfolio"
+owner_name   = "your-name-here"       # <-- apna naam daalo
+environment  = "dev"
+vpc_cidr     = "10.0.0.0/16"
+instance_type = "t2.micro"            # free tier
+your_ip_cidr = "0.0.0.0/0"           # <-- production mein "YOUR.IP.HERE/32" karo
